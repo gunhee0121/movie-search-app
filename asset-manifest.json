@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/movie-search-app/static/css/main.3cb31f1d.css",
-    "main.js": "/movie-search-app/static/js/main.7ab35845.js",
-    "static/js/453.279b5f8d.chunk.js": "/movie-search-app/static/js/453.279b5f8d.chunk.js",
-    "index.html": "/movie-search-app/index.html",
-    "main.3cb31f1d.css.map": "/movie-search-app/static/css/main.3cb31f1d.css.map",
-    "main.7ab35845.js.map": "/movie-search-app/static/js/main.7ab35845.js.map",
-    "453.279b5f8d.chunk.js.map": "/movie-search-app/static/js/453.279b5f8d.chunk.js.map"
+    "main.css": "/movies/static/css/main.3cb31f1d.css",
+    "main.js": "/movies/static/js/main.9717c2c4.js",
+    "static/js/453.279b5f8d.chunk.js": "/movies/static/js/453.279b5f8d.chunk.js",
+    "index.html": "/movies/index.html",
+    "main.3cb31f1d.css.map": "/movies/static/css/main.3cb31f1d.css.map",
+    "main.9717c2c4.js.map": "/movies/static/js/main.9717c2c4.js.map",
+    "453.279b5f8d.chunk.js.map": "/movies/static/js/453.279b5f8d.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3cb31f1d.css",
-    "static/js/main.7ab35845.js"
+    "static/js/main.9717c2c4.js"
   ]
 }
